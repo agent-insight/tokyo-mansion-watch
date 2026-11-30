@@ -1,7 +1,7 @@
 window.TMW_SITE_META = {
-  version: "97",
-  updatedAt: "2026-11-30",
-  updatedLabel: "2026年11月30日"
+  version: "98",
+  updatedAt: "2026-12-01",
+  updatedLabel: "2026年12月1日"
 };
 
 (() => {
