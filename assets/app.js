@@ -59,3 +59,18 @@ if(ranking){
       <b>→</b>
     </a>`).join('');
 }
+
+// Financial institution news: same article source and detail links as the latest-news feed.
+const financialNews = document.getElementById('financialNewsGrid');
+if(financialNews){
+  const items=A.filter(a=>a.category==='金融機関ニュース').sort((a,b)=>String(b.date||'').replaceAll('.','-').localeCompare(String(a.date||'').replaceAll('.','-'))).slice(0,5);
+  if(items.length){
+    financialNews.replaceChildren(...items.map(a=>{
+      const link=document.createElement('a'); link.className='news-row'; link.href='article.html?id='+encodeURIComponent(a.id);
+      for(const [cls,value] of [['news-date',a.date],['news-cat',a.category],['news-title',a.title],['news-arrow','→']]){
+        const el=document.createElement('div'); el.className=cls; el.textContent=value||''; link.append(el);
+      }
+      return link;
+    }));
+  }
+}
