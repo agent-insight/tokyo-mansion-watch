@@ -1,5 +1,5 @@
 window.TMW_SITE_META = {
-  version: "20261229",
+  version: "20261230",
   updatedAt: "2026-12-22",
   updatedLabel: "2026年12月22日"
 };
